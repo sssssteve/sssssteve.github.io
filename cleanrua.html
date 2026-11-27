@@ -1,4 +1,8 @@
 <!doctype html>
 <html lang="zh-CN"><head><script src="appearance.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CleanRUA · 郑冬辰</title><link rel="stylesheet" href="style.css"><script src="trials.js" defer></script></head>
 <body><header><div class="top"><a class="brand" href="index.html"><b>DZ</b> Dongchen Zheng</a><a href="index.html#research">← 返回主页</a><div class="prefs"><a class="lang" hreflang="en" href="cleanrua.en.html">EN</a><button type="button" class="theme" aria-label="切换日光或夜间模式"><span aria-hidden="true">◐</span></button></div></div></header>
-<main class="project-detail"><article><h1>CleanRUA</h1><div class="resources"><a href="https://github.com/Agentic-Intelligence-Lab/CleanRUA">GitHub ↗</a></div><small>真机实验 · 进行中</small><p class="lead">我正在参与 CleanRUA 的真机实验。</p><h2>智能体如何使用机器人</h2><p>CleanRUA 把智能体的提示词、工具和交互循环放在同一个文件里，可以沿着代码看清一次观测如何触发工具调用，再转化为机器人动作。</p><p>项目里有些智能体直接调用运动工具，有些则编写 Python 程序，通过机器人接口执行动作。</p></article></main></body></html>
+<main class="project-detail"><article><h1>CleanRUA</h1><div class="resources"><a href="https://github.com/Agentic-Intelligence-Lab/CleanRUA">GitHub ↗</a></div><small>真机实验 · 进行中</small><p class="lead">我在 CleanRUA 中参与 Franka 真机实验，研究多模态模型怎样根据相机画面选择动作，再利用机械臂的实际反馈决定下一步。</p>
+<h2>我的真机工作</h2><p>我在 Franka 上调试 Direct 和 Code as Policy（CaP）两种控制方式。以「把红色方块叠到蓝色方块上」为例，相机画面用来判断积木和夹爪的位置，机械臂返回的实测位姿用来检查它实际移到了哪里。我把两者和每轮的工具调用对照起来，排查问题出在目标判断、动作执行，还是抓取后的放置。</p>
+<p>一次调用正常返回，只能说明这一步执行完了。判断叠放是否成功，还要回看松开夹爪后的画面，确认红块稳定地留在蓝块上。</p>
+<h2>同一个操作任务，谁来决定下一步？</h2><p>CleanRUA 将每种智能体的提示词、可用工具和决策循环写在同一个文件中。以抓起并放置一块积木为例，项目提供了四种分工方式。</p>
+<ul><li><strong>Direct</strong>　模型观察画面，逐步调用移动或夹爪工具。下一次调用可以根据新画面调整。</li><li><strong>CaP</strong>　模型编写 Python 程序，把接近、抓取、抬起和放置写成一段可检查的动作序列。</li><li><strong>Delegate</strong>　模型可以把「抓起积木」这样的子任务交给视觉语言动作策略 π₀.₅，也可以自己调用运动工具。</li><li><strong>Monitor</strong>　π₀.₅ 执行任务，模型观察进展，在需要纠正动作时介入。</li></ul></article></main></body></html>
