@@ -1,0 +1,73 @@
+/* The homepage and project pages share type, colours and navigation controls in base.css. */
+.mast {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  backdrop-filter: blur(14px);
+}
+.mast-inner {
+  width: min(var(--shell), 100% - var(--pad) * 2);
+  min-height: var(--head-h);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.mast nav { display: flex; gap: 8px; align-items: center; }
+.back, .credit, footer, figcaption, .project-body .caption { font: 12px/1.65 var(--mono); color: var(--muted); }
+.back { padding: 7px 11px; }
+.back:hover, footer a:hover { color: var(--accent); }
+main, footer { width: min(820px, 100% - var(--pad) * 2); margin: auto; }
+.project-heading { padding: clamp(34px, 6.5vh, 64px) 0 28px; border-bottom: 1px solid var(--line); }
+h1 {
+  font: 400 clamp(42px, 6.4vw, 74px)/1.05 var(--serif);
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+.resources { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; }
+.resources a {
+  padding: 7px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: 2px;
+  color: var(--muted);
+  font: 12px/1.5 var(--mono);
+}
+.resources a:hover { color: var(--fg); border-color: var(--accent-line); background: var(--accent-soft); }
+.lead { max-width: 64ch; font: italic 400 clamp(21px, 2.4vw, 27px)/1.5 var(--serif); color: var(--muted); }
+:lang(zh-CN) .lead { font: 400 clamp(17px, 2vw, 21px)/1.75 var(--sans); }
+.credit { display: inline-block; margin-top: 13px; color: var(--accent); }
+.project-body { padding-bottom: clamp(44px, 6vw, 76px); overflow-wrap: anywhere; }
+.project-body h2 { display: flex; gap: 12px; align-items: center; margin: clamp(34px, 4.5vw, 52px) 0 12px; font-size: clamp(20px, 2.2vw, 25px); }
+.project-body h2::before { content: ''; width: 15px; height: 1px; background: var(--accent); flex: none; }
+.project-body p, .project-body ul { max-width: 68ch; color: var(--muted); line-height: 1.85; }
+.project-body p + p, .project-body li + li { margin-top: 12px; }
+.project-body ul { padding-left: 22px; }
+.project-body li::marker { color: var(--accent); }
+.project-body a, footer a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
+.project-body a:hover { text-decoration-color: var(--accent); }
+figure, .table-scroll { margin: 24px 0; max-width: 100%; }
+.evidence img { display: block; max-width: 100%; height: auto; background: var(--surface-2); border: 1px solid var(--line); }
+figcaption, .project-body .caption { margin-top: 8px; }
+video { display: block; width: 100%; height: auto; max-height: 75vh; object-fit: contain; margin-top: 18px; background: #101111; }
+.trial-gallery { margin-top: 34px; background: var(--surface); padding: clamp(12px, 2vw, 20px); border: 1px solid var(--line); }
+.trial-gallery h2 { margin-top: 0; }
+.trial-gallery label { display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; margin: 14px 0 8px; font-size: 14px; }
+.trial-gallery select { max-width: 100%; font: inherit; padding: 8px; border: 1px solid var(--line-2); color: var(--fg); background: var(--bg); }
+.table-scroll { overflow: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; text-align: left; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--surface-2); }
+.detail-robots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-block: 20px; }
+.detail-robots figure { margin: 0; }
+.detail-robots img { display: block; width: 100%; height: clamp(105px, 15vw, 165px); object-fit: contain; padding: 10px; border: 1px solid var(--line); background: var(--tile); }
+.detail-robots figcaption { text-align: center; }
+footer { display: flex; justify-content: space-between; border-top: 1px solid var(--line); gap: 14px; padding: 20px 0 36px; }
+@media (max-width: 640px) {
+  .mast-inner { min-height: 62px; }
+  .back { font-size: 0; padding: 8px; }
+  .back::before { content: '←'; font: 16px/1 var(--sans); }
+  th, td { padding: 8px; }
+}
