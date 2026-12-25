@@ -145,15 +145,5 @@
   .naiwa { width: 46px; }
 }
 
-.upcoming {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 24px;
-  padding: 10px 0;
-  border-block: 1px solid var(--line);
-}
-.upcoming strong { font-size: 17px; font-weight: 550; letter-spacing: -.02em; }
-.upcoming span, .last-update { font-size: 12px; color: var(--muted); }
-.upcoming span { font-family: var(--mono); letter-spacing: .05em; }
+.last-update { font-size: 12px; color: var(--muted); }
 .last-update time { margin-left: 4px; font-variant-numeric: tabular-nums; white-space: nowrap; }
