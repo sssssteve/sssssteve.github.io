@@ -26,3 +26,15 @@
 @media(max-width:860px){.paper:has(.publication-figure){grid-template-columns:minmax(160px,32%) minmax(0,1fr);grid-template-areas:"figure meta" "figure body"}}
 @media(max-width:600px){.paper:has(.publication-figure){grid-template-columns:minmax(0,1fr);grid-template-areas:"figure" "meta" "body";gap:6px}.paper>.publication-figure{margin-bottom:8px}.paper .figure-open{aspect-ratio:2.1}.figure-dialog .fig-foot{align-items:start;flex-direction:column;gap:5px}}
 .publication-figure .source{white-space:nowrap}.publication-figure .source a{text-decoration:underline;text-underline-offset:.15em}
+.paper.submission {
+  grid-template-columns: minmax(195px,29%) minmax(0,1fr);
+  gap: 8px clamp(20px,3vw,42px);
+  align-items: center;
+}
+.submission .paper-meta { margin-bottom: 6px; color: var(--accent); text-transform: none; letter-spacing: .045em; }
+@media (max-width:860px) {
+  .paper.submission { grid-template-columns: minmax(160px,32%) minmax(0,1fr); }
+}
+@media (max-width:600px) {
+  .paper.submission { grid-template-columns: minmax(0,1fr); }
+}

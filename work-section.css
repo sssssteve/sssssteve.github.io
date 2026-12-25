@@ -89,3 +89,71 @@
   #work .work-portfolio { grid-template-columns: 1fr; }
 }
 .tool-desc .repo-link{display:inline-block;color:var(--fg);margin-inline-start:.5em;border-bottom:1px solid var(--line-2);line-height:1.4}
+
+/* Everyday AI assistants. The three companion illustrations share a sprite. */
+#agents {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 26px 4px;
+  border-bottom: 1px solid var(--line);
+}
+#agents-title { font-size: 17px; font-weight: 500; }
+.agent-list {
+  display: flex;
+  gap: clamp(18px, 4vw, 60px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.agent-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.naiwa {
+  overflow: hidden;
+  display: block;
+  width: 52px;
+  aspect-ratio: 1;
+  background: white;
+  padding: 3px;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+}
+.naiwa::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: url("naiwa-agents.png") no-repeat;
+}
+.naiwa.deepseek::before { background-size: 294% auto; background-position: 2% 50%; }
+.naiwa.claude::before { background-size: 314% auto; background-position: 51% 50%; }
+.naiwa.codex::before { background-image: url("naiwa-codex.jpg"); background-size: 137% auto; background-position: 51% 55%; }
+.naiwa.gemini::before { background-size: 306% auto; background-position: 98.6% 50%; }
+[data-theme="dark"] .naiwa { mix-blend-mode: normal; }
+@media (max-width: 930px) {
+  #agents { flex-direction: column; align-items: start; gap: 18px; }
+  .agent-list { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+  .agent-list li { justify-content: center; }
+}
+@media (max-width: 610px) {
+  .agent-list li { flex-direction: column; gap: 6px; font-size: 12px; }
+  .naiwa { width: 46px; }
+}
+
+.upcoming {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding: 10px 0;
+  border-block: 1px solid var(--line);
+}
+.upcoming strong { font-size: 17px; font-weight: 550; letter-spacing: -.02em; }
+.upcoming span, .last-update { font-size: 12px; color: var(--muted); }
+.upcoming span { font-family: var(--mono); letter-spacing: .05em; }
+.last-update time { margin-left: 4px; font-variant-numeric: tabular-nums; white-space: nowrap; }

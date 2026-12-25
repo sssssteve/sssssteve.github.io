@@ -176,6 +176,10 @@
         <span class="sec-label">Research &amp; projects</span>
       </header>
 
+      <div class="upcoming" id="fast-cap">
+        <strong>Fast-CaP</strong>
+        <span lang="en">Coming soon</span>
+      </div>
       <div class="work-portfolio">
         <article class="work-item"><a href="atomwam.en.html">
           <div class="work-cover"><img src="atomwam-cover.webp" alt="Franka moves a yellow cup toward a coaster." width="600" height="360" loading="lazy"></div>
@@ -242,6 +246,15 @@
           <span class="tool-mark" aria-hidden="true">↗</span>
         </li>
       </ul>
+      <section id="agents" aria-labelledby="agents-title">
+        <h3 id="agents-title">AI agents I use</h3>
+        <ul class="agent-list" lang="en">
+          <li><span class="naiwa deepseek" aria-hidden="true"></span>DeepSeek</li>
+          <li><span class="naiwa claude" aria-hidden="true"></span>Claude</li>
+          <li><span class="naiwa codex" aria-hidden="true"></span>Codex</li>
+          <li><span class="naiwa gemini" aria-hidden="true"></span>Gemini</li>
+        </ul>
+      </section>
     </div>
   </section>
 
@@ -257,6 +270,16 @@
         </div>
       </header>
       <ul class="papers">
+        <li class="paper submission" id="cgpl" data-reveal>
+          <div>
+            <h3>CGPL</h3>
+            <span class="paper-en">Code-Guided Policy Learning</span>
+          </div>
+          <div>
+            <div class="paper-meta">Submitted to RSS 2027</div>
+            <p>In CGPL, a coding agent writes a teacher policy that uses simulator information such as object poses to demonstrate manipulation tasks. The student acts using only camera images and proprioception. Even when the student strays from a demonstration, the teacher provides an action for each state the student visits. The agent then uses the student’s failure reports to revise the teacher program and trains a new student from it.</p>
+          </div>
+        </li>
         <li class="paper" data-reveal>
           <figure class="publication-figure"><a class="figure-open" href="atomwam.webp" data-figure="AtomWAM · Fig. 1" aria-label="View full figure · AtomWAM · Fig. 1"><img src="atomwam.webp" loading="lazy" alt="Training data, joint video–action modeling and evaluation"></a><figcaption><b>Fig. 1</b> · Training data, joint video–action modeling and evaluation <span class="source">(Submission manuscript)</span></figcaption></figure>
           <div class="paper-meta"><b>2026</b>Co-first author</div>
@@ -420,6 +443,7 @@
 <footer class="site-foot">
   <div class="shell foot-inner">
     <span class="foot-brand"><span class="brand-mark" aria-hidden="true">DZ</span>© 2026 Dongchen Zheng</span>
+    <span class="last-update">Last updated <time datetime="2026-12-25T10:10+08:00">2026-12-25 10:10 HKT</time></span>
     <div class="foot-links">
       <a href="https://scholar.google.com/citations?hl=en&amp;user=fS5rXbgAAAAJ">Scholar</a>
       <a href="https://github.com/sssssteve">GitHub</a>
