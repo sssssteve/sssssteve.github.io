@@ -29,11 +29,11 @@
   <main><article>
     <header class="project-heading">
       <h1>GeoRefiner</h1>
-      <div class="resources"><a href="https://agentic-intelligence-lab.org/files/Georefiner.pdf">Paper ↗</a></div>
+      <div class="resources"><a href="https://arxiv.org/abs/2612.16438">arXiv ↗</a><a href="https://arxiv.org/pdf/2612.16438">PDF ↗</a><a href="https://github.com/chenhaijier/GeoRefiner">GitHub ↗</a></div>
       <p class="lead">Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models</p>
-      
+      <p class="credit">AAAI 2027 已录用</p>
     </header>
-    <div class="project-body"><h2>在基础策略之后做修正</h2><p>基础 VLA 先给出一段动作。GeoRefiner 结合场景几何、指令和这段动作预测残差，用于修正轨迹。模块位于原策略下游，基础模型参数保持冻结。</p><figure class="publication-figure"><a class="figure-open" href="georefiner.webp" data-figure="GeoRefiner · 图 3" aria-label="放大查看 · GeoRefiner · 图 3"><img src="georefiner.webp" loading="lazy" alt="融合语言、几何与动作信息，对轨迹做残差修正"></a><figcaption><b>图 3</b> · 融合语言、几何与动作信息，对轨迹做残差修正 <span class="source">(<a href="https://agentic-intelligence-lab.org/files/Georefiner.pdf#page=3">原文</a>)</span></figcaption></figure><h2>跨模型复用</h2><p>分阶段训练先建立几何表示，再训练细化模块，并以轻量适配连接新的基础策略。论文比较了不同骨干和环境扰动下的表现。</p></div>
+    <div class="project-body"><h2>在基础策略之后做修正</h2><p>基础 VLA 先给出一段动作。GeoRefiner 结合场景几何、指令和这段动作预测残差，用于修正轨迹。模块位于原策略下游，基础模型参数保持冻结。</p><figure class="publication-figure"><a class="figure-open" href="georefiner.webp" data-figure="GeoRefiner · 图 3" aria-label="放大查看 · GeoRefiner · 图 3"><img src="georefiner.webp" loading="lazy" alt="融合语言、几何与动作信息，对轨迹做残差修正"></a><figcaption><b>图 3</b> · 融合语言、几何与动作信息，对轨迹做残差修正 <span class="source">(<a href="https://arxiv.org/pdf/2612.16438#page=3">原文</a>)</span></figcaption></figure><h2>跨模型复用</h2><p>分阶段训练先建立几何表示，再训练细化模块，并以轻量适配连接新的基础策略。论文比较了不同骨干和环境扰动下的表现。</p></div>
   </article></main>
   <footer><span>郑冬辰</span><a href="index.html">← 返回主页</a></footer>
 <dialog class="figure-dialog" aria-labelledby="figure-title"><div class="fig-head"><strong id="figure-title"></strong><button type="button" aria-label="关闭">×</button></div><img alt=""><div class="fig-foot"><span></span><a href="#">查看原图</a></div></dialog>

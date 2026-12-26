@@ -5,6 +5,9 @@
 }
 .paper .paper-meta{grid-area:meta;align-self:end;display:flex;align-items:baseline;gap:10px;font-size:11px}
 .paper .paper-meta b{display:inline}
+.paper-meta:has(.preprint){flex-wrap:wrap;row-gap:4px}
+.paper-meta .preprint{font:500 13px var(--sans);text-transform:none;letter-spacing:0;color:var(--fg);border-bottom:1px solid var(--line-2)}
+.paper-meta .preprint:hover{border-color:currentColor}
 .paper .paper-copy{grid-area:body}
 .paper .paper-go{grid-area:go}
 .publication-figure{margin:0}
