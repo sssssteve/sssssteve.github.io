@@ -98,14 +98,22 @@
           我在香港大学研究<strong>具身智能</strong>与<strong>机器人学习</strong>，关心机器人智能体（RUA）如何观察现场、调用机械臂完成任务，以及它能否在失败后修改自己的程序，让下一次更可靠。
         </p>
         <div class="hero-actions">
-          <a class="btn btn--solid btn--down" data-magnetic href="#work">查看研究与作品 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2.5v11M2.5 8 8 13.5 13.5 8"/></svg></a>
-          <a class="btn" data-magnetic href="mailto:u3670783@connect.hku.hk">邮件联系 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6.5 4H12v5.5"/></svg></a>
+          <a class="btn btn--solid btn--down" data-magnetic href="#work">研究与作品 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2.5v11M2.5 8 8 13.5 13.5 8"/></svg></a>
+          <a class="btn cv-link" href="cv.html">查看 CV</a>
+          <a class="btn hero-mail" data-magnetic href="mailto:u3670783@connect.hku.hk">邮件联系 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6.5 4H12v5.5"/></svg></a>
         </div>
-        <div class="hero-foot">
-          <span>Focus — RUA · RSI</span>
-          <span>Lab — Agentic Intelligence × INFIFORCE</span>
-          <span>PhD — 2027</span>
-        </div>
+        <section class="news" id="news" aria-labelledby="news-title">
+          <h2 id="news-title">近况</h2>
+          <div>
+            <p><time datetime="2026-12">2026.12</time><span><a href="atomwam.html">Atom-0.5</a> 预印本发布，研究人类视频与机器人数据的持续预训练。</span></p>
+            <p><time datetime="2026-12">2026.12</time><span><a href="georefiner.html">GeoRefiner</a> 获 AAAI 2027 录用。</span></p>
+            <details>
+              <summary><span>更早动态</span><span>收起</span></summary>
+              <p><time datetime="2026-09">2026.09</time><span><a href="atomego.html">AtomEgo</a> 预印本发布，比较三种人机数据联合训练方法。</span></p>
+              <p><time datetime="2026-05">2026.05</time><span>加入 Agentic Intelligence Lab × INFIFORCE，担任研究助理。</span></p>
+            </details>
+          </div>
+        </section>
       </div>
 
     <div class="hero-plot" aria-hidden="true">
@@ -209,7 +217,7 @@
         <h3>开源工具 <span>Open source</span></h3>
         <span class="mono">06 repositories</span>
       </div>
-      <ul class="tools" data-stagger>
+      <ul class="tools">
         <li class="tool"><span class="tool-no">01</span><a class="tool-name" href="cleanrua.html">CleanRUA</a><span class="tool-desc">用单文件实现不同的机器人智能体；我参与其中的 Franka 真机实验。 <a class="repo-link" href="https://github.com/Agentic-Intelligence-Lab/CleanRUA">GitHub ↗</a></span></li>
         <li class="tool">
           <span class="tool-no">02</span>
@@ -217,6 +225,10 @@
           <span class="tool-desc">在仿真中用 VR 手柄采集双臂示范，同步记录相机画面、机器人状态和动作。</span>
           <span class="tool-mark" aria-hidden="true">↗</span>
         </li>
+      </ul>
+      <details class="more-tools">
+        <summary><span>展开其余 4 项工具</span><span>收起工具</span></summary>
+        <ul class="tools">
         <li class="tool">
           <span class="tool-no">03</span>
           <a class="tool-name" href="atom-0.html">Atom-0 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6.5 4H12v5.5"/></svg></a>
@@ -242,6 +254,7 @@
           <span class="tool-mark" aria-hidden="true">↗</span>
         </li>
       </ul>
+      </details>
       <section id="agents" aria-labelledby="agents-title">
         <h3 id="agents-title">我常用的 AI 助手</h3>
         <ul class="agent-list" lang="en">
@@ -267,8 +280,8 @@
       </header>
       <ul class="papers">
         <li class="paper submission" id="fast-cap" data-reveal>
-          <h3>Fast-CaP</h3>
-          <div><div class="paper-meta" lang="en">Coming soon</div></div>
+          <h3><a href="fast-cap.html">Fast-CaP</a></h3>
+          <div><div class="paper-meta" lang="en">Coming soon</div><p>机器人能否边执行当前动作，边预判接下来的操作风险？</p></div>
         </li>
         <li class="paper submission" id="cgpl" data-reveal>
           <div>
@@ -336,7 +349,6 @@
         <span class="sec-index">03 / 05</span>
         <h2 id="interests-title">博士研究兴趣</h2>
         <span class="sec-label">Research interests</span>
-        <p class="sec-note">我关心两个问题：机器人智能体（RUA）接到任务后，如何观察现场、调用机械臂，并在动作出错时调整；以及一次尝试结束后，它能否从记录中找出失败原因，修改自己的程序，让下一次尝试更可靠——也就是递归自改进（RSI）。</p>
       </header>
 
       <article class="interest" data-reveal>
@@ -346,7 +358,7 @@
         </div>
         <div class="interest-body">
           <h3>把机器人当成工具来用</h3>
-          <p>我关心智能体如何把机器人作为工具使用：根据相机观测选择下一步动作，调用控制接口，再根据执行反馈决定继续、调整还是重试。复现 RAX 时，我可以把生成的程序与机械臂的实际动作对照起来。</p>
+          <p>夹爪抓空后，智能体该换个视角看一眼，还是调整抓取位置？我想研究它如何利用相机画面和机械臂反馈选择下一步动作，再检查调整是否奏效。</p>
           <a class="feature-link" href="rax.html#demo">观看 RAX 复现演示 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 8h11M8 2.5 13.5 8 8 13.5"/></svg></a>
         </div>
       </article>
@@ -357,7 +369,7 @@
           <div class="interest-id"><b>Recursive Self-Improvement</b><span>02</span></div>
         </div>
         <div class="interest-body">
-          <h3>从失败记录中改写自己</h3>
+          <h3>从失败记录中改进策略</h3>
           <p>一次抓取失败后，系统能否提出新的观测方式或修改动作程序？我尤其关心如何在相同条件下比较修改前后的表现，再换一批任务布局，检验改动是否值得保留。</p>
         </div>
       </article>
@@ -370,7 +382,7 @@
       <header class="sec-head" data-reveal>
         <span class="sec-index">04 / 05</span>
         <h2 id="exp-title">教育与经历</h2>
-        <span class="sec-label">Background</span>
+        <a class="sec-action" href="cv.html">查看完整简历</a>
       </header>
       <ul class="timeline">
         <li class="log" data-reveal>
@@ -402,15 +414,6 @@
           </div>
         </li>
       </ul>
-      <div class="honors" data-reveal>
-        <span class="log-when">竞赛与荣誉</span>
-        <ul>
-          <li>光电设计竞赛东北赛区金奖</li>
-          <li>TRIZ 国家三等奖</li>
-          <li>数学建模辽宁省二等奖</li>
-          <li>东北大学院三等奖学金</li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -443,7 +446,7 @@
 <footer class="site-foot">
   <div class="shell foot-inner">
     <span class="foot-brand"><span class="brand-mark" aria-hidden="true">DZ</span>© 2026 郑冬辰 · Dongchen Zheng</span>
-    <span class="last-update">最近更新 <time datetime="2026-12-26T22:42+08:00">2026-12-26 22:42 HKT</time></span>
+    <span class="last-update">最近更新 <time datetime="2026-12-26T23:08+08:00">2026-12-26 23:08 HKT</time></span>
     <div class="foot-links">
       <a href="https://scholar.google.com/citations?hl=en&amp;user=fS5rXbgAAAAJ">Scholar</a>
       <a href="https://github.com/sssssteve">GitHub</a>

@@ -95,17 +95,25 @@
           <span class="name-en"><span class="slash" aria-hidden="true">/</span>郑冬辰</span>
         </h1>
         <p class="lede">
-          I study <strong>embodied AI</strong> and <strong>robot learning</strong> at the University of Hong Kong. I care about how robot-use agents (RUA) observe a scene, call a robot arm to finish a task, and whether they can revise their own programs after a failed attempt.
+          At the University of Hong Kong, I study <strong>embodied AI</strong> and <strong>robot learning</strong>. My focus is how agents control robot arms, detect failures and revise their programs for the next attempt.
         </p>
         <div class="hero-actions">
           <a class="btn btn--solid btn--down" data-magnetic href="#work">View work <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2.5v11M2.5 8 8 13.5 13.5 8"/></svg></a>
-          <a class="btn" data-magnetic href="mailto:u3670783@connect.hku.hk">Email me <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6.5 4H12v5.5"/></svg></a>
+          <a class="btn cv-link" href="cv.en.html">View CV</a>
+          <a class="btn hero-mail" data-magnetic href="mailto:u3670783@connect.hku.hk">Email me <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6.5 4H12v5.5"/></svg></a>
         </div>
-        <div class="hero-foot">
-          <span>Focus — RUA · RSI</span>
-          <span>Lab — Agentic Intelligence × INFIFORCE</span>
-          <span>PhD — 2027</span>
-        </div>
+        <section class="news" id="news" aria-labelledby="news-title">
+          <h2 id="news-title">News</h2>
+          <div>
+            <p><time datetime="2026-12">2026.12</time><span><a href="atomwam.en.html">Atom-0.5</a> preprint released on continual pretraining with human and robot data.</span></p>
+            <p><time datetime="2026-12">2026.12</time><span><a href="georefiner.en.html">GeoRefiner</a> was accepted at AAAI 2027.</span></p>
+            <details>
+              <summary><span>Earlier news</span><span>Show less</span></summary>
+              <p><time datetime="2026-09">2026.09</time><span><a href="atomego.en.html">AtomEgo</a> preprint released on three ways to combine human and robot data.</span></p>
+              <p><time datetime="2026-05">2026.05</time><span>Joined Agentic Intelligence Lab × INFIFORCE as a research assistant.</span></p>
+            </details>
+          </div>
+        </section>
       </div>
 
     <div class="hero-plot" aria-hidden="true">
@@ -206,10 +214,10 @@
       <div class="hardware-line" aria-label="Robot platforms"><h3>Robot platforms</h3><div class="hardware-choices"><button type="button" data-robot="0" aria-label="Enlarge Piper"><img src="platform.webp" loading="lazy" width="48" height="48" alt="Piper · Bimanual"><span class="robot-foot"><b>Piper</b><small>Bimanual</small></span></button><button type="button" data-robot="1" aria-label="Enlarge ARX"><img src="arx.webp" loading="lazy" width="48" height="48" alt="ARX · Bimanual"><span class="robot-foot"><b>ARX</b><small>Bimanual</small></span></button><button type="button" data-robot="2" aria-label="Enlarge Franka"><img src="franka.webp" loading="lazy" width="48" height="48" alt="Franka · Single arm"><span class="robot-foot"><b>Franka</b><small>Single arm</small></span></button></div></div>
 
       <div class="sub-head" data-reveal>
-        <h3>Open-source tools <span>Open source</span></h3>
+        <h3>Open-source tools</h3>
         <span class="mono">06 repositories</span>
       </div>
-      <ul class="tools" data-stagger>
+      <ul class="tools">
         <li class="tool"><span class="tool-no">01</span><a class="tool-name" href="cleanrua.en.html">CleanRUA</a><span class="tool-desc">Single-file robot-use agents. I contribute to experiments on Franka. <a class="repo-link" href="https://github.com/Agentic-Intelligence-Lab/CleanRUA">GitHub ↗</a></span></li>
         <li class="tool">
           <span class="tool-no">02</span>
@@ -217,6 +225,10 @@
           <span class="tool-desc">Collect bimanual demonstrations with VR controllers in simulation, with synchronized cameras, robot states and actions.</span>
           <span class="tool-mark" aria-hidden="true">↗</span>
         </li>
+      </ul>
+      <details class="more-tools">
+        <summary><span>Show 4 more tools</span><span>Show fewer tools</span></summary>
+        <ul class="tools">
         <li class="tool">
           <span class="tool-no">03</span>
           <a class="tool-name" href="atom-0.en.html">Atom-0 <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6.5 4H12v5.5"/></svg></a>
@@ -242,6 +254,7 @@
           <span class="tool-mark" aria-hidden="true">↗</span>
         </li>
       </ul>
+      </details>
       <section id="agents" aria-labelledby="agents-title">
         <h3 id="agents-title">AI agents I use</h3>
         <ul class="agent-list" lang="en">
@@ -267,8 +280,8 @@
       </header>
       <ul class="papers">
         <li class="paper submission" id="fast-cap" data-reveal>
-          <h3>Fast-CaP</h3>
-          <div><div class="paper-meta" lang="en">Coming soon</div></div>
+          <h3><a href="fast-cap.en.html">Fast-CaP</a></h3>
+          <div><div class="paper-meta" lang="en">Coming soon</div><p>Can a robot anticipate a failure in its next move while it is still executing the current one?</p></div>
         </li>
         <li class="paper submission" id="cgpl" data-reveal>
           <div>
@@ -336,7 +349,6 @@
         <span class="sec-index">03 / 05</span>
         <h2 id="interests-title">PhD research interests</h2>
         <span class="sec-label">Directions</span>
-        <p class="sec-note">I care about two questions: how a robot-use agent (RUA) observes a scene, calls an arm and adjusts when a motion fails; and whether it can diagnose a failed trial, revise its own program and make the next attempt more reliable — that is, recursive self-improvement (RSI).</p>
       </header>
 
       <article class="interest" data-reveal>
@@ -346,7 +358,7 @@
         </div>
         <div class="interest-body">
           <h3>Using a robot as a tool</h3>
-          <p>With a robot-use agent, the immediate question is what to do next. If the gripper misses, can the agent inspect another camera view, decide where to move, call the right tool and verify the result? Reproducing RAX lets me compare each generated command with what the arm actually did.</p>
+          <p>When a gripper misses, should the agent inspect another camera view or adjust its target? I study how an agent chooses a next step from visual and physical feedback and checks whether it worked.</p>
           <a class="feature-link" href="rax.en.html#demo">Watch the RAX demo <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 8h11M8 2.5 13.5 8 8 13.5"/></svg></a>
         </div>
       </article>
@@ -357,7 +369,7 @@
           <div class="interest-id"><b>Recursive Self-Improvement</b><span>02</span></div>
         </div>
         <div class="interest-body">
-          <h3>Rewriting itself from failure records</h3>
+          <h3>Learning from failed attempts</h3>
           <p>Can an agent review a failed grasp, propose a new observation routine or revise its action program? I want to compare the two versions on matched layouts, then test whether the change carries over to unseen layouts.</p>
         </div>
       </article>
@@ -370,7 +382,7 @@
       <header class="sec-head" data-reveal>
         <span class="sec-index">04 / 05</span>
         <h2 id="exp-title">Education &amp; experience</h2>
-        <span class="sec-label">Background</span>
+        <a class="sec-action" href="cv.en.html">View full CV</a>
       </header>
       <ul class="timeline">
         <li class="log" data-reveal>
@@ -402,15 +414,6 @@
           </div>
         </li>
       </ul>
-      <div class="honors" data-reveal>
-        <span class="log-when">Honors</span>
-        <ul>
-          <li>Gold award, Northeast division, Optoelectronic Design Competition</li>
-          <li>National third prize, TRIZ</li>
-          <li>Second prize, Liaoning Mathematical Modeling</li>
-          <li>College scholarship, Northeastern University</li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -443,7 +446,7 @@
 <footer class="site-foot">
   <div class="shell foot-inner">
     <span class="foot-brand"><span class="brand-mark" aria-hidden="true">DZ</span>© 2026 Dongchen Zheng</span>
-    <span class="last-update">Last updated <time datetime="2026-12-26T22:42+08:00">2026-12-26 22:42 HKT</time></span>
+    <span class="last-update">Last updated <time datetime="2026-12-26T23:08+08:00">2026-12-26 23:08 HKT</time></span>
     <div class="foot-links">
       <a href="https://scholar.google.com/citations?hl=en&amp;user=fS5rXbgAAAAJ">Scholar</a>
       <a href="https://github.com/sssssteve">GitHub</a>
